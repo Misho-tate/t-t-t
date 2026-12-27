@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="h.$re3;!]|uY9qfu(j$;" x="-711" y="-1055"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="music_playable_play" id="in+N{B[ckC!y[^v]j~,!"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_tone_playable" id="[z)sv=*bl#ndvTv7u%5d"><value name="note"><shadow type="device_note" id="j4h3*XJ9%^ohboR#bu4/"><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id="|/;ye8z1SSd[{:S:sXI."><field name="fraction">BeatFraction.Whole</field></shadow></value></shadow><block type="music_tone_playable" id="Hpw3vzIm_psaXLcQPzCi"><value name="note"><shadow type="device_note" id="U(B.,qXMco6L*p)3w4Hm"><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id=")Jrm871x~Tcy(r^AdYA/"><field name="fraction">BeatFraction.Whole</field></shadow></value></block></value><next><block type="controls_if" id="umvCeGM3M|n=winW(@:Z"><mutation elseif="1" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="J[kEa-@Gb{+]Ljvcbw4M" disabled-reasons="pxt_automatic_disabled"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="1@]$5=YyLL4rESB9:Sn="><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="Em`i%Ka:#=(kqjFT=*Ky" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_random" id="DyMe;c*JsP-X^FBU]|dl"><value name="min"><shadow type="math_number" id="{yAR[y[m1XL+pQaYkt%k"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="!c3b08!8LKi_$/UzDbhC"><field name="NUM">3</field></shadow></value></block></value><value name="B"><shadow type="math_number" id=")agkP!}Fb{4x`*ekIll#"><field name="NUM">1</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="~h`;`:SAJM:UmvNSU1^B"><field name="LEDS">`
+        . . # # . 
+        . # . # # 
+        # . # . # 
+        # # . # . 
+        . # # . .
+        `</field></block></statement><value name="IF1"><shadow type="logic_boolean" id="xZl^d,@)wIs`wh|O.VZz"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="tzz(:w%zC`Q!giqb7jHr"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id=")Q8MH}3)@Sg?LwuE*%-+" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_random" id="fEg3Y,I:6.z7fG]Q)M^o"><value name="min"><shadow type="math_number" id="v%5!.R8O.QX/~.PP#Sd."><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="TTPOEl,uHLSsMPeBW]Th"><field name="NUM">3</field></shadow></value></block></value><value name="B"><shadow type="math_number" id="3|}L3XB!;5N|xCs7gv7S"><field name="NUM">2</field></shadow></value></block></value><statement name="DO1"><block type="device_show_leds" id="S|{s7~M`NC]h(|s?`)+X"><field name="LEDS">`
+        # . . . # 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . # . # .
+        `</field></block></statement><statement name="ELSE"><block type="device_show_leds" id="TLM?xBnt4YS7op?V})JY"><field name="LEDS">`
+        # # # # . 
+        # . . # # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field></block></statement></block></next></block></statement></block><block type="device_while" id="7,S{_7tP5l8qn4T^rC/$" disabled-reasons="pxt_automatic_disabled" x="-200" y="-855"><value name="COND"><shadow type="logic_boolean" id="T)SN6o08{Wui.eQxsnw:"><field name="BOOL">FALSE</field></shadow><block type="device_get_button2" id="LUeq{PiHza3Q%fV]j1oK" disabled-reasons="pxt_automatic_disabled"><field name="NAME">Button.A</field></block></value></block><block type="device_show_leds" id="}wsTQTgJ|`Ie45:T0do(" disabled-reasons="pxt_automatic_disabled" x="-28" y="-665"><field name="LEDS">`
+        . . # # . 
+        . # . # # 
+        # . . . # 
+        # # . # . 
+        . # # . .
+        `</field><next><block type="device_pause" id=")+!dv%S7zddO:UDTsi+:" disabled-reasons="pxt_automatic_disabled"><value name="pause"><shadow type="timePicker" id="ze7F].RVOy!rL)@WHyfb" disabled-reasons="pxt_automatic_disabled"><field name="ms">3</field></shadow></value><next><block type="device_show_leds" id="^|AYPnuC~?Ni@%}+Fj;i" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        # . . . # 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . # . # .
+        `</field><next><block type="device_pause" id="-/Z@kI+?d+-qPHz{~XlJ" disabled-reasons="pxt_automatic_disabled"><value name="pause"><shadow type="timePicker" id="gh4m%t?42b%z2W~7}Mmr" disabled-reasons="pxt_automatic_disabled"><field name="ms">3</field></shadow></value><next><block type="device_show_leds" id="waLzc{atU1_{.pS;r(9h" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        # # # # . 
+        # . . # # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_pause" id="ilwa[ynE5edIeK#eNWV5" disabled-reasons="pxt_automatic_disabled"><value name="pause"><shadow type="timePicker" id="s{Fi6f#Hfr#h):V(]u2}" disabled-reasons="pxt_automatic_disabled"><field name="ms">3</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block><block type="pxt-on-start" id="#8[@EPQ83^*HGlA$Cr//" x="-227" y="-596"></block><block type="device_forever" id="|b]-zTM9mbH=yNE#`D/F" x="0" y="0"></block></xml>
